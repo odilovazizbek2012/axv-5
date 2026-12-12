@@ -1,0 +1,37 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="1-misol"/>
+        <attribute name="authors" value="user"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-01 03:06:53 "/>
+        <attribute name="created" value="dXNlcjtXSU4tSEhIUlBOQ1E2NEM7MjAyNi0xMi0wMTsiMDI6MzE6NTEgIjsyNjg4"/>
+        <attribute name="edited" value="dXNlcjtXSU4tSEhIUlBOQ1E2NEM7MjAyNi0xMi0wMTsiMDM6MDY6NTMgIjsyOzI4MDI="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="username, usernameInput, password" type="String" array="False" size=""/>
+            <assign variable="username" expression="&quot;admin&quot;"/>
+            <assign variable="password" expression="&quot;1&quot;"/>
+            <input variable="usernameInput"/>
+            <if expression="username == usernameInput">
+                <then>
+                    <declare name="passwordInput" type="String" array="False" size=""/>
+                    <input variable="passwordInput"/>
+                    <if expression="password == passwordInput">
+                        <then>
+                            <output expression="&quot;Dasturga xush kelisbzi&quot;" newline="True"/>
+                        </then>
+                        <else>
+                            <output expression="&quot;Password xato&quot;" newline="True"/>
+                        </else>
+                    </if>
+                </then>
+                <else>
+                    <output expression="&quot;Usename xato&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
